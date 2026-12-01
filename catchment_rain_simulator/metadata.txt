@@ -1,0 +1,18 @@
+[general]
+name=CatchmentFlow 3D: Point Catchment & Rain Simulator
+qgisMinimumVersion=3.0
+supportsQt6=True
+qgisMaximumVersion=4.99
+description=Click any point on a DEM to delineate its upslope catchment area, generate its bounding box, and run an interactive 3D rainfall & overland flow simulation inside that bounding box.
+version=1.0.0
+author=Nikunj Salve
+email=nksalve.work@gmail.com
+about=CatchmentFlow 3D lets you pick any pour point on the QGIS map canvas, delineates the upslope watershed/catchment polygon, creates its bounding box, and launches a WebGL2 3D rainfall and shallow-water flow simulator over that catchment bounding box.
+tracker=https://github.com
+repository=https://github.com
+tags=catchment, watershed, pour point, bounding box, rainfall, 3d flow, hydrology, dem
+category=Raster
+icon=icon.png
+experimental=False
+deprecated=False
+server=False
